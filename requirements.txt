@@ -1,0 +1,4 @@
+# Pygame — 窗口、图像、输入与主循环
+pygame>=2.5.0,<3
+# NumPy — pygame.surfarray 用于自动检测精灵表顶部场景切片
+numpy>=1.26.0,<3
